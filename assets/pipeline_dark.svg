@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 436" width="866" height="436" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">How a video frame goes through the six networks</title>
+<desc id="d">Every frame goes through encode, read, decode and mask_encode. read matches the frame against the memory bank, decode gives the alpha matte, and mask_encode updates the sensory memory. Every fifth frame, memorize adds the frame to the memory bank and deep_update refreshes the sensory memory.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.8 L9.2,5 L0,9.2 z" fill="#9c9c9c"/></marker></defs>
+<rect width="866" height="436" rx="10" fill="#0d1117"/>
+<g transform="translate(18,18)">
+<text x="0" y="82" font-size="11" font-weight="600" text-anchor="start" fill="#9c9c9c">EVERY FRAME</text>
+<text x="0" y="232" font-size="11" font-weight="600" text-anchor="start" fill="#9c9c9c">KEPT ON</text>
+<text x="0" y="246" font-size="11" font-weight="600" text-anchor="start" fill="#9c9c9c">THE GPU</text>
+<text x="0" y="335" font-size="11" font-weight="600" text-anchor="start" fill="#9c9c9c">EVERY 5TH</text>
+<text x="0" y="349" font-size="11" font-weight="600" text-anchor="start" fill="#9c9c9c">FRAME</text>
+<text x="8" y="123" font-size="13" font-weight="600" text-anchor="start" fill="#f0f0f0">Frame</text>
+<path d="M54,118 L108,118" fill="none" stroke="#9c9c9c" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="110" y="96" width="124" height="44" rx="6" fill="#12304f" stroke="#338ced" stroke-width="1.5"/>
+<text x="172.0" y="115" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f0f0">encode</text>
+<text x="172.0" y="131" font-size="11" text-anchor="middle" fill="#9c9c9c">features and keys</text>
+<path d="M234,118 L270,118" fill="none" stroke="#9c9c9c" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="272" y="96" width="124" height="44" rx="6" fill="#12304f" stroke="#338ced" stroke-width="1.5"/>
+<text x="334.0" y="115" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f0f0">read</text>
+<text x="334.0" y="131" font-size="11" text-anchor="middle" fill="#9c9c9c">matches the memory</text>
+<path d="M396,118 L432,118" fill="none" stroke="#9c9c9c" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="434" y="96" width="124" height="44" rx="6" fill="#12304f" stroke="#338ced" stroke-width="1.5"/>
+<text x="496.0" y="115" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f0f0">decode</text>
+<text x="496.0" y="131" font-size="11" text-anchor="middle" fill="#9c9c9c">makes the matte</text>
+<path d="M558,118 L594,118" fill="none" stroke="#9c9c9c" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="596" y="96" width="124" height="44" rx="6" fill="#12304f" stroke="#338ced" stroke-width="1.5"/>
+<text x="658.0" y="115" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f0f0">mask_encode</text>
+<text x="658.0" y="131" font-size="11" text-anchor="middle" fill="#9c9c9c">the matte's features</text>
+<path d="M496,96 L496,62" fill="none" stroke="#9c9c9c" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="496" y="54" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f0f0">Alpha matte</text>
+<rect x="248" y="206" width="172" height="44" rx="22" fill="#21262d" stroke="#474747" stroke-width="1"/>
+<text x="334.0" y="225" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f0f0">Memory bank</text>
+<text x="334.0" y="241" font-size="11" text-anchor="middle" fill="#9c9c9c">first frame + 4 latest entries</text>
+<rect x="456" y="206" width="264" height="44" rx="22" fill="#21262d" stroke="#474747" stroke-width="1"/>
+<text x="588.0" y="225" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f0f0">Sensory memory</text>
+<text x="588.0" y="241" font-size="11" text-anchor="middle" fill="#9c9c9c">what the model carries from frame to frame</text>
+<path d="M334,206 L334,142" fill="none" stroke="#9c9c9c" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M496,206 L496,142" fill="none" stroke="#9c9c9c" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M658,140 L658,204" fill="none" stroke="#9c9c9c" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="342" y="180" font-size="11" font-weight="400" text-anchor="start" fill="#9c9c9c">read</text>
+<text x="504" y="180" font-size="11" font-weight="400" text-anchor="start" fill="#9c9c9c">read</text>
+<text x="666" y="180" font-size="11" font-weight="400" text-anchor="start" fill="#9c9c9c">updated</text>
+<rect x="272" y="316" width="124" height="44" rx="6" fill="#12304f" stroke="#338ced" stroke-width="1.5"/>
+<text x="334.0" y="335" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f0f0">memorize</text>
+<text x="334.0" y="351" font-size="11" text-anchor="middle" fill="#9c9c9c">a new memory entry</text>
+<rect x="526" y="316" width="124" height="44" rx="6" fill="#12304f" stroke="#338ced" stroke-width="1.5"/>
+<text x="588.0" y="335" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" font-weight="600" text-anchor="middle" fill="#f0f0f0">deep_update</text>
+<text x="588.0" y="351" font-size="11" text-anchor="middle" fill="#9c9c9c">a deeper refresh</text>
+<path d="M334,316 L334,252" fill="none" stroke="#9c9c9c" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M588,316 L588,252" fill="none" stroke="#9c9c9c" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M720,118 L770,118 L770,338 L652,338" fill="none" stroke="#9c9c9c" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<path d="M770,338 L770,382 L334,382 L334,362" fill="none" stroke="#9c9c9c" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="778" y="232" font-size="11" font-weight="400" text-anchor="start" fill="#9c9c9c">the</text>
+<text x="778" y="246" font-size="11" font-weight="400" text-anchor="start" fill="#9c9c9c">matte's</text>
+<text x="778" y="260" font-size="11" font-weight="400" text-anchor="start" fill="#9c9c9c">features</text>
+</g>
+</svg>

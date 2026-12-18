@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 866 444" width="866" height="444" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Video matting speed of MatAnyone-E and MatAnyone-E-Fast on an RTX 3080</title>
+<desc id="d">1024×1024: MatAnyone-E 21.4 FPS, MatAnyone-E-Fast 140.0 FPS; 1280×720: MatAnyone-E 21.8 FPS, MatAnyone-E-Fast 152.1 FPS; 1920×1080: MatAnyone-E 14.6 FPS, MatAnyone-E-Fast 71.7 FPS; 2560×1440: MatAnyone-E 9.5 FPS, MatAnyone-E-Fast 39.6 FPS; 3840×2160: MatAnyone-E 4.8 FPS, MatAnyone-E-Fast 17.9 FPS</desc>
+<rect width="866" height="444" rx="10" fill="#0d1117"/>
+<g transform="translate(18,18)">
+<text x="0" y="20" font-size="17" font-weight="600" fill="#f0f0f0">Video matting speed on an RTX 3080</text>
+<text x="0" y="42" font-size="13" fill="#9c9c9c">Frames per second of the matting loop, frames already on the GPU; average of 5 warmed runs. Longer is better.</text>
+<rect x="0" y="62" width="12" height="12" rx="2" fill="#8c8c8c"/>
+<text x="18" y="72.5" font-size="13" fill="#f0f0f0">MatAnyone-E, official PyTorch</text>
+<rect x="212" y="62" width="12" height="12" rx="2" fill="#338ced"/>
+<text x="230" y="72.5" font-size="13" fill="#f0f0f0">MatAnyone-E-Fast, TensorRT</text>
+<text x="118" y="118.0" font-size="14" font-weight="600" text-anchor="end" fill="#f0f0f0">1024×1024</text>
+<text x="118" y="136.0" font-size="12" text-anchor="end" fill="#9c9c9c">6.5× faster</text>
+<path d="M132.0,104.0 h85.4 a4.0,4.0 0 0 1 4.0,4.0 v8.0 a4.0,4.0 0 0 1 -4.0,4.0 H132.0 z" fill="#8c8c8c"/>
+<text x="228.4" y="116.0" font-size="13" font-weight="400" fill="#f0f0f0">21.4</text>
+<path d="M132.0,122.0 h579.5 a4.0,4.0 0 0 1 4.0,4.0 v8.0 a4.0,4.0 0 0 1 -4.0,4.0 H132.0 z" fill="#338ced"/>
+<text x="722.5" y="134.0" font-size="13" font-weight="600" fill="#f0f0f0">140.0</text>
+<text x="118" y="176.0" font-size="14" font-weight="600" text-anchor="end" fill="#f0f0f0">1280×720</text>
+<text x="118" y="194.0" font-size="12" text-anchor="end" fill="#9c9c9c">7.0× faster</text>
+<path d="M132.0,162.0 h87.0 a4.0,4.0 0 0 1 4.0,4.0 v8.0 a4.0,4.0 0 0 1 -4.0,4.0 H132.0 z" fill="#8c8c8c"/>
+<text x="230.0" y="174.0" font-size="13" font-weight="400" fill="#f0f0f0">21.8</text>
+<path d="M132.0,180.0 h630.0 a4.0,4.0 0 0 1 4.0,4.0 v8.0 a4.0,4.0 0 0 1 -4.0,4.0 H132.0 z" fill="#338ced"/>
+<text x="773.0" y="192.0" font-size="13" font-weight="600" fill="#f0f0f0">152.1</text>
+<text x="118" y="234.0" font-size="14" font-weight="600" text-anchor="end" fill="#f0f0f0">1920×1080</text>
+<text x="118" y="252.0" font-size="12" text-anchor="end" fill="#9c9c9c">4.9× faster</text>
+<path d="M132.0,220.0 h56.7 a4.0,4.0 0 0 1 4.0,4.0 v8.0 a4.0,4.0 0 0 1 -4.0,4.0 H132.0 z" fill="#8c8c8c"/>
+<text x="199.7" y="232.0" font-size="13" font-weight="400" fill="#f0f0f0">14.6</text>
+<path d="M132.0,238.0 h294.8 a4.0,4.0 0 0 1 4.0,4.0 v8.0 a4.0,4.0 0 0 1 -4.0,4.0 H132.0 z" fill="#338ced"/>
+<text x="437.8" y="250.0" font-size="13" font-weight="600" fill="#f0f0f0">71.7</text>
+<text x="118" y="292.0" font-size="14" font-weight="600" text-anchor="end" fill="#f0f0f0">2560×1440</text>
+<text x="118" y="310.0" font-size="12" text-anchor="end" fill="#9c9c9c">4.2× faster</text>
+<path d="M132.0,278.0 h35.4 a4.0,4.0 0 0 1 4.0,4.0 v8.0 a4.0,4.0 0 0 1 -4.0,4.0 H132.0 z" fill="#8c8c8c"/>
+<text x="178.4" y="290.0" font-size="13" font-weight="400" fill="#f0f0f0">9.5</text>
+<path d="M132.0,296.0 h161.0 a4.0,4.0 0 0 1 4.0,4.0 v8.0 a4.0,4.0 0 0 1 -4.0,4.0 H132.0 z" fill="#338ced"/>
+<text x="304.0" y="308.0" font-size="13" font-weight="600" fill="#f0f0f0">39.6</text>
+<text x="118" y="350.0" font-size="14" font-weight="600" text-anchor="end" fill="#f0f0f0">3840×2160</text>
+<text x="118" y="368.0" font-size="12" text-anchor="end" fill="#9c9c9c">3.7× faster</text>
+<path d="M132.0,336.0 h16.1 a4.0,4.0 0 0 1 4.0,4.0 v8.0 a4.0,4.0 0 0 1 -4.0,4.0 H132.0 z" fill="#8c8c8c"/>
+<text x="159.1" y="348.0" font-size="13" font-weight="400" fill="#f0f0f0">4.8</text>
+<path d="M132.0,354.0 h70.5 a4.0,4.0 0 0 1 4.0,4.0 v8.0 a4.0,4.0 0 0 1 -4.0,4.0 H132.0 z" fill="#338ced"/>
+<text x="213.5" y="366.0" font-size="13" font-weight="600" fill="#f0f0f0">17.9</text>
+<line x1="132" y1="94" x2="132" y2="380" stroke="#474747" stroke-width="1"/>
+</g>
+</svg>

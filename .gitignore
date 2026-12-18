@@ -1,0 +1,24 @@
+# Upstream code and weights are fetched by `python -m matanyone_e_trt.setup`, never committed
+third_party/
+checkpoints/
+
+# Generated artefacts: ONNX graphs, TensorRT engines, timing caches, reference outputs, results
+work/
+results/
+*.onnx
+*.engine
+*.plan
+*.cache
+
+# Plugin build output, and the TensorRT headers its build downloads when it finds none
+plugin/build/
+plugin/third_party/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Settings of local tools
+.claude/

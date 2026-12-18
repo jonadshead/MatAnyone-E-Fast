@@ -1,0 +1,9 @@
+# Text files are stored with LF in the repository and checked out in the platform's own line endings
+* text=auto
+*.cu text
+*.h text
+*.cpp text
+*.py text
+*.md text
+*.png binary
+*.mp4 binary
